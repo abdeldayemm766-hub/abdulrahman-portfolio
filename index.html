@@ -3,64 +3,254 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Abdulrahman Alaaaldin, Information Security Engineer</title>
-<meta name="claude:search" content="Personal portfolio website of Abdulrahman Alaaaldin, an information security engineer. It presents an about section, skills, selected projects and contact details in a clean navy and cobalt layout.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Abdulrahman Alaaaldin — Penetration Testing &amp; Vulnerability Analysis</title>
+<meta name="description" content="Abdulrahman Alaaaldin, Computer Science student at Tanta University and DEPI trainee in the Vulnerability Analyst &amp; Penetration Tester track. Recon and triage tooling, web application security, penetration testing internships.">
+<meta name="theme-color" content="#05080e">
+<meta property="og:title" content="Abdulrahman Alaaaldin — Penetration Testing &amp; Vulnerability Analysis">
+<meta property="og:description" content="Computer Science student at Tanta University. DEPI Vulnerability Analyst &amp; Penetration Tester track. I build recon and triage tooling and turn the results into findings a team can act on.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <nav aria-label="Main"><a href="#top">Abdulrahman Alaaaldin</a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
-    <div class="hero" id="top">
-      <h1>Abdulrahman<br>Alaaaldin</h1>
-      <p class="role">Information Security Engineer</p>
-      <p class="lead">I find the gaps in a system before someone else does, and help teams close them for good.</p>
-      <div class="actions"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#projects">See my work</a></div>
-      <p class="meta">Based in Cairo, Egypt. Open to opportunities.</p>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Abdulrahman Alaaaldin</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
 </header>
-<main class="wrap">
-  <section id="about" class="split">
-    <h2>Security work that people can actually act on.</h2>
-    <div>
-      <p>I am an information security engineer based in Cairo. My work sits where finding weaknesses meets fixing them: testing how systems behave under pressure, reading the signals that matter, and turning the results into changes a team can ship.</p>
-      <p>I care about clear reporting over scare tactics. A finding is only useful if the people who own the system understand the risk, know what to change first, and can verify the fix afterwards.</p>
-      <dl>
-        <div><dt>Focus</dt><dd>Offensive and defensive security</dd></div>
-        <div><dt>Languages</dt><dd>Arabic, English</dd></div>
+
+<main id="main">
+  <section class="hero wrap" id="top">
+    <p class="kicker"><span class="dot" aria-hidden="true"></span>Penetration testing · Vulnerability analysis</p>
+    <h1>Abdulrahman<br>Alaaaldin</h1>
+    <p class="lead">Computer Science student at Tanta University, training in offensive security. I build the tooling that turns a flood of raw assessment results into a short list of risks a team can actually fix.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See the work</a>
+      <a class="btn" href="mailto:abdul.alaaaldin@gmail.com">Get in touch</a>
+    </div>
+    <ul class="facts">
+      <li><span class="k">Based in</span><span class="v">Cairo, Egypt</span></li>
+      <li><span class="k">Languages</span><span class="v">Arabic, English</span></li>
+      <li><span class="k">Status</span><span class="v live">Open to pentesting internships</span></li>
+    </ul>
+  </section>
+
+  <section class="strip" aria-label="At a glance">
+    <div class="wrap strip-inner">
+      <div class="stat"><strong>5</strong><span>people on the ReconForge team</span></div>
+      <div class="stat"><strong>48h</strong><span>NASA Space Apps hackathon</span></div>
+      <div class="stat"><strong>3</strong><span>security training programmes</span></div>
+      <div class="stat"><strong>20</strong><span>certificates on record</span></div>
+    </div>
+  </section>
+
+  <section class="wrap sec split" id="about">
+    <div class="sec-head">
+      <p class="label">01 / About</p>
+      <h2>Finding the weakness is half of it. The other half is making the fix obvious.</h2>
+    </div>
+    <div class="sec-body">
+      <p>I am a Computer Science student at Tanta University (2023–2027) and a trainee in DEPI's Vulnerability Analyst &amp; Penetration Tester track. Penetration testing is the direction I am building toward: I study how web applications and networks fail under pressure, then build the tooling that makes that work faster and repeatable.</p>
+      <p>Most of what I do sits between the scanner and the report. A scan returns hundreds of leads, and a tester's real value is in the triage: knowing which few of them matter, why, and what to change first. I care about clear, evidence-backed findings over scare tactics, because a finding nobody can act on is not a finding yet.</p>
+      <dl class="about-list">
+        <div><dt>Focus</dt><dd>Penetration testing, vulnerability assessment, web application security</dd></div>
+        <div><dt>Building</dt><dd>Tooling that sorts and prioritises security findings, in Python and Flask</dd></div>
+        <div><dt>Looking for</dt><dd>A penetration testing internship where findings get reviewed by people more experienced than me</dd></div>
       </dl>
     </div>
   </section>
-  <section id="skills">
-    <h2>The toolkit</h2>
-    <div class="skills">
-      <div class="skill"><h3>Security</h3><ul><li>Network Security</li><li>Vulnerability Assessment</li><li>Penetration Testing</li><li>Incident Response</li><li>Threat Modelling</li></ul></div>
-      <div class="skill"><h3>Tools</h3><ul><li>Wireshark</li><li>Nmap</li><li>Burp Suite</li><li>Splunk</li><li>Linux</li><li>Git</li></ul></div>
-      <div class="skill"><h3>Development</h3><ul><li>Python</li><li>Bash</li><li>SQL</li><li>HTML &amp; CSS</li><li>JavaScript</li></ul></div>
+
+  <section class="wrap sec" id="projects">
+    <div class="sec-head wide">
+      <p class="label">02 / Projects</p>
+      <h2>Selected work</h2>
+    </div>
+
+    <article class="project feature">
+      <div class="shot main">
+        <div class="chrome" aria-hidden="true"><span></span><span></span><span></span><em>reconforge — triage view (illustration)</em></div>
+        <a class="shot-link" href="reconforge-triage.png" target="_blank" rel="noopener"><img src="reconforge-triage.png" width="1680" height="800" alt="Illustrative diagram of the triage view: raw assessment results narrowed to a short prioritised list, grouped by severity." loading="lazy"><span class="zoom">Open full size</span></a>
+      </div>
+      <div class="project-body">
+        <p class="label">01 · DEPI graduation project · Team of 5</p>
+        <h3>ReconForge</h3>
+        <p>A security assessment project built at the end of DEPI's Vulnerability Analyst &amp; Penetration Tester track, with a team of five. ReconForge takes the output of a web assessment and organises it: findings are grouped, ranked by severity, and written up in a form a client or a senior tester can act on.</p>
+        <p>The value is in the triage rather than the collection. In the demo run it gathered <strong>806 raw results</strong> and narrowed them to <strong>5 prioritised items</strong>, each with its reasoning attached, covering common web issue classes such as SSRF, open redirect and security misconfiguration.</p>
+        <p class="muted">The image above is an illustration of the interface, not a screenshot of the tool.</p>
+        <ul class="chips">
+          <li>Python</li><li>Flask</li><li>SQLite</li><li>Team of 5</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shot">
+        <div class="chrome" aria-hidden="true"><span></span><span></span><span></span><em>nasafire1.runasp.net</em></div>
+        <a class="shot-link" href="aerowings.png" target="_blank" rel="noopener"><img src="aerowings.png" width="1440" height="900" alt="AEROWINGS landing page with a dark wildfire-themed hero and Arabic interface." loading="lazy"><span class="zoom">Open full size</span></a>
+      </div>
+      <div class="project-body">
+        <p class="label">02 · NASA Space Apps Challenge · Cairo · 48-hour hackathon</p>
+        <h3>AEROWINGS</h3>
+        <p>A wildfire intelligence platform built with Samy Ayman in a 48-hour hackathon. It reads NASA datasets to spot fires from satellite imagery, forecast where the risk moves next, and help a response team plan. The whole interface ships in Arabic and English, with a guest login for the live map.</p>
+        <ul class="chips">
+          <li>NASA open data</li><li>Satellite fire detection</li><li>Risk forecasting</li><li>Bilingual AR / EN</li>
+        </ul>
+        <p class="link-row"><a class="text-link" href="https://nasafire1.runasp.net/" target="_blank" rel="noopener">Visit the live site<span aria-hidden="true"> ↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project no-shot">
+      <div class="project-body">
+        <p class="label">03 · Team project</p>
+        <h3>Pharmacy Management System</h3>
+        <p>A pharmacy management system built with a team, delivered with the documentation that makes a handover possible: data model, module behaviour and operating rules, written out across 63 pages of technical documentation.</p>
+        <ul class="chips">
+          <li>System design</li><li>Technical documentation</li><li>Team delivery</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap sec split" id="skills">
+    <div class="sec-head">
+      <p class="label">03 / Skills</p>
+      <h2>The toolkit</h2>
+    </div>
+    <div class="sec-body">
+      <div class="skill-grid">
+        <div class="skill">
+          <h3>Offensive security</h3>
+          <ul class="chips"><li>Penetration testing</li><li>Ethical hacking</li><li>Vulnerability assessment</li><li>Web application security</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Recon &amp; testing tools</h3>
+          <ul class="chips"><li>Burp Suite</li><li>subfinder</li><li>httpx</li><li>katana</li><li>ffuf</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Development</h3>
+          <ul class="chips"><li>Python</li><li>Flask</li><li>SQLite</li><li>C++</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Systems &amp; network</h3>
+          <ul class="chips"><li>Linux</li><li>Network security</li><li>CCNA</li></ul>
+        </div>
+      </div>
     </div>
   </section>
-  <section id="projects">
-    <h2>Selected work</h2>
-    <!-- Replace these three with real projects -->
-    <div class="projects">
-      <article><h3>Your project title here</h3><p>One line on the problem you tackled and the outcome.</p></article>
-      <article><h3>Your project title here</h3><p>A short line on what the tool does, the stack you used, and your role in it.</p></article>
-      <article><h3>Your project title here</h3><p>A short line on what you built, who it was for, and what changed because of it.</p></article>
+
+  <section class="wrap sec" id="certifications">
+    <div class="sec-head wide">
+      <p class="label">04 / Certifications</p>
+      <h2>Certifications and programmes</h2>
+      <p class="muted">Twenty on record, from Cisco and Red Hat to TryHackMe and Huawei. The full list lives on <a class="text-link" href="https://www.linkedin.com/in/abdulrahman-alaaaldin-77b2a8310/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert"><p class="label">Cisco</p><ul><li>CCNA — three-course track</li></ul></div>
+      <div class="cert"><p class="label">MaharaTech</p><ul><li>Red Hat System Administration I</li></ul></div>
+      <div class="cert"><p class="label">TryHackMe</p><ul><li>Pre-Security</li><li>Introduction to Cyber Security</li></ul></div>
+      <div class="cert"><p class="label">Huawei</p><ul><li>HCCDA-Tech Essentials</li><li>Networking Basics</li><li>Linux Basics</li></ul></div>
+      <div class="cert"><p class="label">Programs</p><ul><li>McKinsey Forward</li><li>Aspire Leaders Program</li></ul></div>
+      <div class="cert"><p class="label">Course certificates</p><ul><li>Ethical Hacking</li><li>Introduction to Network Security</li><li>Python Programming Basics</li></ul></div>
     </div>
   </section>
-  <section id="contact" class="split">
-    <div><h2>Let’s talk</h2><p class="muted">Open to security roles, freelance engagements, and a good conversation about threat models.</p></div>
-    <!-- Replace with real links -->
+
+  <section class="wrap sec split" id="timeline">
+    <div class="sec-head">
+      <p class="label">05 / Timeline</p>
+      <h2>How I got here</h2>
+    </div>
+    <div class="sec-body">
+      <ol class="timeline">
+        <li>
+          <p class="when">2023 – 2027</p>
+          <h3>Computer Science student, Tanta University</h3>
+          <p>Undergraduate study in Computer Science.</p>
+        </li>
+        <li>
+          <p class="when">DEPI</p>
+          <h3>Vulnerability Analyst &amp; Penetration Tester track</h3>
+          <p>Trainee on the offensive security track, where ReconForge became the graduation project.</p>
+        </li>
+        <li>
+          <p class="when">ITI</p>
+          <h3>Summer training in cybersecurity</h3>
+          <p>Summer programme at the Information Technology Institute in Tanta.</p>
+        </li>
+        <li>
+          <p class="when">NTI / Cisco</p>
+          <h3>Full CCNA path</h3>
+          <p>Networking fundamentals through routing and switching, across the Cisco course track.</p>
+        </li>
+        <li>
+          <p class="when">Hackathon</p>
+          <h3>NASA Space Apps Challenge, Cairo</h3>
+          <p>48 hours to ship AEROWINGS with a small team.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="achievements">
+    <div class="sec-head wide">
+      <p class="label">06 / Achievements</p>
+      <h2>What I would point a recruiter to</h2>
+    </div>
+    <div class="ach-grid">
+      <div class="ach">
+        <h3>DEPI graduation project</h3>
+        <p>Delivered ReconForge, a findings triage and reporting project, with a five-person team.</p>
+      </div>
+      <div class="ach">
+        <h3>NASA Space Apps, Cairo</h3>
+        <p>Shipped a working wildfire intelligence platform inside a 48-hour hackathon.</p>
+      </div>
+      <div class="ach">
+        <h3>CCNA path with NTI / Cisco</h3>
+        <p>Worked the full networking track alongside the security programme.</p>
+      </div>
+      <div class="ach">
+        <h3>Twenty certificates</h3>
+        <p>Across Cisco, Red Hat, Huawei, TryHackMe and leadership programmes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec contact-sec" id="contact">
+    <div class="sec-head wide">
+      <p class="label">07 / Contact</p>
+      <h2>Looking for a penetration testing intern?</h2>
+      <p class="muted">I answer emails and LinkedIn messages, and I am happy to walk through any of the work above.</p>
+    </div>
     <div class="contact">
-      <div><span>Email</span><strong>hello@example.com</strong></div>
-      <div><span>LinkedIn</span><strong>linkedin.com/in/your-handle</strong></div>
-      <div><span>GitHub</span><strong>github.com/your-handle</strong></div>
+      <a href="mailto:abdul.alaaaldin@gmail.com"><span>Email</span><strong>abdul.alaaaldin@gmail.com</strong></a>
+      <a href="https://www.linkedin.com/in/abdulrahman-alaaaldin-77b2a8310/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>abdulrahman-alaaaldin-77b2a8310</strong></a>
+      <a href="https://github.com/abdulalaaaldin-cell" target="_blank" rel="noopener"><span>GitHub</span><strong>abdulalaaaldin-cell</strong></a>
     </div>
   </section>
 </main>
-<footer class="wrap">© <span id="year">2026</span> Abdulrahman Alaaaldin. All rights reserved.</footer>
+
+<footer class="wrap foot">
+  <p>© <span id="year">2026</span> Abdulrahman Alaaaldin</p>
+  <p class="muted">Cairo, Egypt</p>
+</footer>
+
 <script src="script.js"></script>
 </body>
 </html>
